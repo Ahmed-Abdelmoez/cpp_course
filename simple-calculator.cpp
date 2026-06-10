@@ -2,16 +2,44 @@
 using namespace std;
 int main(){
 
-    int num1,num2 ;
-    cout << " Enter num1 ";
+    int num1,num2;
+    char op;
+
+    cout << "Enter First Number ";
     cin >> num1;
 
-    cout << " Enter num2 ";
+    cout << "Enter an Operator ";
+    cin >> op;
+
+    cout << "Enter Second Number ";
     cin >> num2;
 
-    cout << num1 << " + " << num2 <<" = "<< num1+num2 << endl;
-    cout << num1 << " - " << num2 <<" = "<< num1+num2 << endl;
-    cout << num1 << " * " << num2 <<" = "<< num1+num2 << endl;
-    cout << num1 << " / " << num2 <<" = "<< num1+num2 << endl;
+    int result;
 
+    if (op == '+')
+    {
+        result = num1+num2;
+    }
+
+    else if (op == '-')
+    {   
+        result=num1-num2;
+    }
+
+    else if (op == '*')
+    {   
+        result=num1*num2;
+    }
+
+    else if (op == '/')
+    {   
+        result=num1/num2;
+    }
+
+    else 
+    {
+        cout << " invaled operator";
+    }
+    
+    cout << result;
 }
